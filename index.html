@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 21st Birthday!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Added floating stars background -->
+    <div class="stars-background">
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+    </div>
+
+    <div class="background-decoration">
+        <div class="moving-bg"></div>
+    </div>
+    
+    <!-- Enhanced celebration page with cake and wishes -->
+    <div class="celebration-page" id="celebrationPage" style="display: none;">
+        <!-- Added continuous confetti background to celebration -->
+        <div class="celebration-confetti-bg" id="celebrationConfetti"></div>
+        
+        <div class="celebration-content">
+            <div class="birthday-cake">
+                <div class="cake-layers">
+                    <div class="cake-layer bottom"></div>
+                    <div class="cake-layer middle"></div>
+                    <div class="cake-layer top"></div>
+                </div>
+                <div class="candles">
+                    <div class="candle"><div class="flame"></div></div>
+                    <div class="candle"><div class="flame"></div></div>
+                    <div class="candle"><div class="flame"></div></div>
+                </div>
+            </div>
+            
+            <h1 class="celebration-title">Happy Birthday Nenek Awokaokw!</h1>
+            <p class="celebration-message">You popped all 21 balloons!</p>
+            
+            <!-- Added birthday wishes section -->
+            <div class="wishes-section">
+                <p class="wish-text">21 years of amazing moments...</p>
+                <div class="sparkles">
+                    <span class="sparkle"></span>
+                    <span class="sparkle"></span>
+                    <span class="sparkle"></span>
+                    <span class="sparkle"></span>
+                    <span class="sparkle"></span>
+                </div>
+            </div>
+            
+            <div class="celebration-confetti"></div>
+            <button class="play-again-btn" id="playAgainBtn">Play Again</button>
+        </div>
+    </div>
+
+
+        <!-- Added polaroid frames section for friend photos -->
+        <div class="polaroids-container">
+            <div class="polaroid">
+                <div class="polaroid-image" style="background-image: url('photo 1.jpeg');"></div>
+                <p class="polaroid-caption">HAPPY</p>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-image" style="background-image: url('photo 2.jpeg');"></div>
+                <p class="polaroid-caption">21TH</p>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-image" style="background-image: url('photo 3.jpeg');"></div>
+                <p class="polaroid-caption">BIRTHDAY</p>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-image" style="background-image: url('photo 4.jpeg');"></div>
+                <p class="polaroid-caption">REGINA</p>
+            </div>
+            <div class="polaroid">
+                <div class="polaroid-image" style="background-image: url('photo 5.jpeg');"></div>
+                <p class="polaroid-caption">NENEK WKWKW</p>
+            </div>
+        </div>
+
+        <header class="header">
+        <h1 class="title">HAPPY 21th BIRTHDAY! KAPAN NIKAH?</h1>
+        <p class="subtitle">Pop all 21 balloons to celebrate</p>
+        </header>
+
+         <main class="container">
+        <section class="stats-section">
+            <div class="stat">
+                <span class="stat-label">Popped:</span>
+                <span class="stat-value" id="popped">0</span>
+                <span class="stat-max">/ 21</span>
+            </div>
+        </section>
+
+        <section class="balloons-container" id="balloonsContainer">
+        </section>
+
+        <button class="reset-btn" id="resetBtn">New Game</button>
+    </main>
+
+    <footer class="footer">
+        <p>Click on the balloons to pop them and celebrate!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
